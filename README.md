@@ -6,6 +6,8 @@ German) live, sit see-through over your wallpaper like the terminal, and
 install as normal Arch packages, so they show up in the app launcher
 (`Super` + `Space`).
 
+![Omasql, OmaTask and OmaTokens over an Omarchy wallpaper](docs/oma-apps.png)
+
 | | App | What it does |
 | --- | --- | --- |
 | <img src="https://raw.githubusercontent.com/FabianJ-L/omasql/main/pkgbuild/omasql.svg" width="40"> | **[Omasql](https://github.com/FabianJ-L/omasql)** | A keyboard-first SQLite client: SQL editor with completion, schema browser, row inspector, CSV/JSON export, and "Fix with AI" for failed statements (Claude, Codex, …). |
